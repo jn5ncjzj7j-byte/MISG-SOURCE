@@ -12,7 +12,15 @@
       "subtitle": "Minecraft Java launcher for iOS",
       "localizedDescription": "MISG Amethyst is an iOS launcher for Minecraft Java Edition, with version management, mod and resource-pack support, shader options, and renderer settings.",
       "iconURL": "https://raw.githubusercontent.com/jn5ncjzj7j-byte/Amethyst-MISG/nexa/migrate-launcher-redesign-fixes/Natives/Assets.xcassets/AppIcon-Light.appiconset/1024x1024.png",
-      "versions": []
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "7be26a3",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/jn5ncjzj7j-byte/Amethyst-MISG/releases/download/Commit-7be26a3/Commit-7be26a3.amethyst-1.2.0-ios.ipa",
+          "size": 222346824
+        }
+      ]
     }
   ],
   "news": []
