@@ -1,1 +1,44 @@
-# MISG-SOURCE
+# MISG SOURCE
+
+A public iOS app source using the AltStore-compatible source format.
+
+## Source URLs
+
+- KSign-style filename: https://raw.githubusercontent.com/jn5ncjzj7j-byte/MISG-SOURCE/main/repo.json
+- Alternate filename: https://raw.githubusercontent.com/jn5ncjzj7j-byte/MISG-SOURCE/main/source.json
+
+Both JSON files are kept in sync.
+
+## Compatibility
+
+The AltStore source format is supported by KSign, Feather, AltStore and SideStore. ESign supports many AltStore-style sources, but compatibility can vary by app and version. Other sideloading apps may require their own format or conversion.
+
+## Adding apps
+
+Add an app object to the `apps` array in both `repo.json` and `source.json`.
+
+Each app listing should include:
+- `name`
+- `bundleIdentifier` matching the app's actual Info.plist
+- `developerName`
+- `localizedDescription`
+- `iconURL`
+- `versions` with a direct IPA URL, version, release date, description and file size
+
+Keep versions newest-first. Only publish apps and builds you are authorized to distribute. Never publish private certificates, provisioning profiles, passwords, signing keys or other secrets.
+
+## Source identity
+
+- Name: MISG SOURCE
+- Identifier: com.misg.source
+
+Keep the identifier stable after users have added the source.
+
+## Validation checklist
+
+1. JSON parses successfully.
+2. Bundle identifier matches the IPA's Info.plist.
+3. Download URL points directly to the intended IPA.
+4. Version, release date, minimum iOS version and file size are accurate.
+5. You have permission to distribute the app.
+
