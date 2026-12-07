@@ -1,0 +1,18 @@
+{
+  "name": "Example App",
+  "bundleIdentifier": "com.example.app",
+  "developerName": "Developer Name",
+  "subtitle": "Short app summary",
+  "localizedDescription": "Describe the app and what it does.",
+  "iconURL": "https://example.com/icon.png",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-07T00:00:00Z",
+      "downloadURL": "https://example.com/example-app.ipa",
+      "size": 1000000,
+      "localizedDescription": "Initial release",
+      "minOSVersion": "15.0"
+    }
+  ]
+}
