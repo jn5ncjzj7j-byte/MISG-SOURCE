@@ -21,6 +21,22 @@
           "size": 222346824
         }
       ]
+    },
+    {
+      "name": "Delta X",
+      "bundleIdentifier": "com.gloop.deltamobile",
+      "developerName": "Delta",
+      "subtitle": "Delta X 2.750.2040",
+      "localizedDescription": "Third-party IPA listing. Verify the publisher and download source before installing.",
+      "versions": [
+        {
+          "version": "2.750.2040",
+          "buildVersion": "2.750.2040",
+          "date": "2026-12-15",
+          "downloadURL": "https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa",
+          "size": 159867983
+        }
+      ]
     }
   ],
   "news": []
