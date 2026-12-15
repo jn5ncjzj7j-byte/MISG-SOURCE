@@ -27,12 +27,12 @@
   "bundleIdentifier": "com.gloop.deltamobile",
   "developerName": "Delta Dynamic",
   "subtitle": "A Roblox Executor",
-  "localizedDescription": "this app not from offial source",
+  "localizedDescription": "this app not from official source",
   "iconURL": "https://example.com/path/to/app-icon.png",
   "versions": [
     {
       "version": "2.750.2046",
-      "buildVersion": "1",
+      "buildVersion": "2",
       "date": "2026-12-15",
       "downloadURL": "https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa",
       "size": 159867983
