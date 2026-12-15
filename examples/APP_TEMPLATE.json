@@ -1,0 +1,17 @@
+{
+  "name": "Your App Name",
+  "bundleIdentifier": "com.yourname.yourapp",
+  "developerName": "Your Name or Organization",
+  "subtitle": "A short app subtitle",
+  "localizedDescription": "Describe what the app does, its main features, and any important requirements.",
+  "iconURL": "https://example.com/path/to/app-icon.png",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "buildVersion": "1",
+      "date": "2026-01-01",
+      "downloadURL": "https://example.com/path/to/your-app.ipa",
+      "size": 12345678
+    }
+  ]
+}
