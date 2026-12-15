@@ -41,6 +41,16 @@ A copy-and-edit template is available at [examples/APP_TEMPLATE.json](examples/A
 
 The template is documentation only; it is not included in the live app catalog and its example URL is not a real app download.
 
+## Automatic validation
+
+GitHub Actions runs a source validator on every push to `main` and every pull request targeting `main`. It checks JSON syntax, matching source files, required app and version fields, duplicate bundle identifiers, release URLs and file sizes. Missing or placeholder app icons are reported as warnings so they can be fixed without blocking unrelated source updates.
+
+You can also run the same check locally with Node.js 22 or newer:
+
+```sh
+node scripts/validate-source.mjs
+```
+
 ## Source identity
 
 - Name: MISG SOURCE
