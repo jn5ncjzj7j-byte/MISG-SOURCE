@@ -27,6 +27,20 @@ Each app listing should include:
 
 Keep versions newest-first. Only publish apps and builds you are authorized to distribute. Never publish private certificates, provisioning profiles, passwords, signing keys or other secrets.
 
+## App listing template
+
+A copy-and-edit template is available at [examples/APP_TEMPLATE.json](examples/APP_TEMPLATE.json).
+
+1. Copy the template object into the `apps` array in both `repo.json` and `source.json`.
+2. Replace every sample value with details from your own app.
+3. Set `bundleIdentifier` to the exact identifier inside the IPA.
+4. Set `downloadURL` to a direct download link for your authorized IPA.
+5. Set `size` to the IPA file size in bytes.
+6. Add newer releases at the beginning of the `versions` array.
+7. Remove all placeholder values and test the source before sharing it.
+
+The template is documentation only; it is not included in the live app catalog and its example URL is not a real app download.
+
 ## Source identity
 
 - Name: MISG SOURCE
